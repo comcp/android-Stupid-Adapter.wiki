@@ -42,13 +42,18 @@ Welcome to the android-Stupid-Adapter wiki!
 	2.2 执行顺序
 
 		当adapter开始 getView 时
-		判断IXViewHolder是否创建,未创建
+		判断IXViewHolder是否创建,
+		
+		未创建
+		
 			开始创建IXViewHolder,
 			1.实例化IXViewHolder
 			2.(只执行一次)调用 (6) setInflater(inflater);
 			3.(只执行一次)调用 (1) onCreat(adapter, context);
 			4.(只执行一次)调用 (2) setOnClickItemListener
 			5.(只执行一次)调用 (3) setOnLongClickItemListener
+		
 		已创建(循环执行)
+			
 			1.(7) onDestory(position, getCount());
 			2.(5) getView(object, position);
