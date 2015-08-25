@@ -60,4 +60,4 @@ Welcome to the android-Stupid-Adapter wiki!
 			1.(7) onDestory(position, getCount());
 			2.(5) getView(object, position);
 
-#-------------分割线----大清早起来写代码--2015-08-26 7:54-------没写完,明天再说吧-----------
+#--分割线----大清早起来写代码--2015-08-26 7:54-------没写完,明天再说吧!
