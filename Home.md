@@ -21,7 +21,7 @@ Welcome to the android-Stupid-Adapter wiki!
 		   回调
 		   public boolean onLongClickItem(View v, int p) //v 当前点击的控件,p 当前点击的元素位置,
 
-2. XViewHolder<T>
+2. IXViewHolder 
 
 		viewholder 主要实现 IXViewHolder 方法,并按照 IXViewHolder 的要求实现,
 		只要继承了IXViewHolder的类就可以传递给adapter构造
