@@ -39,7 +39,7 @@ Welcome to the android-Stupid-Adapter wiki!
 		6)View setInflater(LayoutInflater inflater);
 
 		7)void onDestory(int nextPosition, int count);
-	执行顺序
+	2.2 执行顺序
 		当adapter开始 getView 时
 		判断IXViewHolder是否创建,未创建
 			开始创建IXViewHolder,
