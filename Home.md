@@ -1,4 +1,6 @@
 Welcome to the android-Stupid-Adapter wiki!
+
+
 1.XAdapter2
 
 	1.1.实例化 
